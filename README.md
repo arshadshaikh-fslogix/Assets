@@ -1,9 +1,9 @@
 # Arshad Shaikh portfolio
 
-Static portfolio site tailored to Arshad's cloud engineering profile. Open `index.html` in a browser to preview. The résumé section embeds the supplied AVD résumé PDF; the page also includes the professional portrait, project screenshots, and attached certificates in `assets/`.
+Static portfolio site for Arshad's cloud engineering profile. The résumé section embeds the supplied AVD résumé PDF, and the page includes the professional portrait, project screenshots, and certificates in `assets/`.
 
-## Publish with GitHub Pages
+## GitHub Pages
 
-Create a public repository under `arshadshaikh-fslogix`, upload the contents of this folder to the repository root, then open **Settings → Pages** and select **Deploy from a branch**, branch `main`, folder `/ (root)`. GitHub Pages will show the published site URL on that settings page. The résumé PDF and image assets are included in the repository so the page works after publishing.
+The repository contains the complete site and résumé. Enable Pages in **Settings → Pages**, choose **Deploy from a branch**, then select branch `main` and folder `/ (root)`. GitHub Pages will display the published URL in the Pages settings.
 
-The page uses plain HTML, CSS, and JavaScript, with Google Fonts loaded from the web when available.
+The site uses HTML, CSS, and JavaScript. Google Fonts load from the web when available.
