@@ -12,3 +12,23 @@
 @media(max-width:600px){.project-images .project-image-wide img{max-height:280px}}
 .project-points{margin:12px 0 0;padding-left:16px;color:#9ba9a2;font-size:10px;line-height:1.7}.project-points li+li{margin-top:5px}.project-link{display:inline-block;margin-top:12px;color:var(--mint);font:9px var(--mono);text-decoration:none}.project-link:hover{text-decoration:underline}.project-points-panel{align-self:center;padding:19px 22px;background:rgba(7,13,15,.32);border:1px solid rgba(184,240,119,.12);border-radius:3px}
 .contact-actions{gap:12px;width:min(100%,220px)}.contact-actions .button{width:100%;min-width:0;padding:14px 16px;font-size:13px;font-weight:700;border-radius:3px}.contact-actions .contact-link{display:flex;align-items:center;justify-content:space-between;width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:3px;color:var(--ink);font-size:13px;font-weight:700;transition:color .2s,border-color .2s,background .2s}.contact-actions .contact-link:hover{color:var(--mint);border-color:rgba(184,240,119,.45);background:rgba(184,240,119,.04)}
+
+
+/* Azure workflow diagrams and component marks, keeping the original dark and lime palette */
+.azure-icon{display:inline-flex;align-items:center;justify-content:center;color:var(--mint)}
+.azure-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.skill-card:first-child .azure-icon svg,.credential-symbol:first-child svg{fill:currentColor;stroke:none}
+.workflow-band{display:flex;align-items:center;gap:30px;padding:19px 22px;margin-top:1px;background:var(--panel2);border:1px solid var(--line)}
+.workflow-caption,.path-label{font:9px var(--mono);letter-spacing:.12em;color:var(--mint);white-space:nowrap}
+.workflow-track{display:flex;align-items:center;justify-content:space-between;gap:15px;flex:1;color:#dce5de;font:10px var(--mono)}
+.workflow-track i{font-style:normal;color:var(--mint)}
+.project-workflow{display:flex;align-items:center;gap:9px;margin-top:18px;padding:12px;background:rgba(184,240,119,.035);border:1px solid rgba(184,240,119,.14);border-radius:3px;overflow-x:auto}
+.flow-node{display:flex;align-items:center;gap:7px;min-width:max-content;color:#c9d4cd;font:9px var(--mono)}
+.flow-node b{display:grid;place-items:center;width:20px;height:20px;border:1px solid rgba(184,240,119,.36);border-radius:50%;color:var(--mint);font-size:8px;font-weight:400}
+.project-workflow>i{font-style:normal;color:var(--mint);font-size:13px}
+.credential-path{display:flex;align-items:center;gap:18px;margin:4px 0 24px;padding:15px 17px;background:rgba(184,240,119,.035);border:1px solid rgba(184,240,119,.13)}
+.path-flow{display:flex;align-items:center;gap:11px;flex-wrap:wrap;font:10px var(--mono);color:#dce5de}
+.path-flow span{padding:5px 8px;border:1px solid var(--line);border-radius:3px}
+.path-flow i{font-style:normal;color:var(--mint)}
+.credential-symbol.azure-icon svg{width:20px;height:20px}
+@media(max-width:720px){.workflow-band{align-items:flex-start;flex-direction:column;gap:12px}.workflow-track{width:100%;overflow-x:auto;justify-content:flex-start;padding-bottom:3px;white-space:nowrap}.credential-path{align-items:flex-start;flex-direction:column;gap:10px}.path-flow{gap:7px}.project-workflow{margin-top:14px}}
