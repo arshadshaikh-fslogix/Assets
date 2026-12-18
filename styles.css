@@ -32,3 +32,11 @@
 .path-flow i{font-style:normal;color:var(--mint)}
 .credential-symbol.azure-icon svg{width:20px;height:20px}
 @media(max-width:720px){.workflow-band{align-items:flex-start;flex-direction:column;gap:12px}.workflow-track{width:100%;overflow-x:auto;justify-content:flex-start;padding-bottom:3px;white-space:nowrap}.credential-path{align-items:flex-start;flex-direction:column;gap:10px}.path-flow{gap:7px}.project-workflow{margin-top:14px}}
+
+/* Project evidence opens at full size and stays fully visible in its preview. */
+.project-image-link{display:block;overflow:hidden;border-radius:3px;background:#e8ebec;cursor:zoom-in;outline-offset:3px}
+.project-images .project-image-link img{height:195px;object-fit:contain;object-position:center;transition:transform .2s,filter .2s}
+.project-image-link:hover img{transform:scale(1.025);filter:brightness(.94)}
+.project-images .project-image-wide .project-image-link img{height:auto;max-height:330px;object-fit:contain}
+@media(max-width:850px){.project-images .project-image-link img{height:220px}}
+@media(max-width:600px){.project-images .project-image-link img{height:auto;max-height:280px}.project-images .project-image-wide .project-image-link img{max-height:280px}}
